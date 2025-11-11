@@ -5,3 +5,4 @@ streamlit
 openpyxl
 plotly
 numpy
+joblib
